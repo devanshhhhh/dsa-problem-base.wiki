@@ -1,13 +1,3 @@
-# Map your DSA journey with this problem base using Obsidian
-
-## How to use?
-
-Download Obsidian (https://obsidian.md/) from the official site. Just clone the repo and open the folder in Obsidian. 
-
-Congrats! you have a mind map for all the wonderful problems.
-
-Missing topics: Backtacking, Dynamic Programming, Graphs (will add more questions to Heaps as well)
-
 
 ![Screenshot (69)](https://github.com/devanshhhhh/dsa-problem-base/assets/84448303/2cc3b696-93c0-4307-ac9b-b5d53b38713c)
 
