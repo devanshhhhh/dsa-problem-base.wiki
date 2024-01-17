@@ -6,3 +6,5 @@
 ![Screenshot (71)](https://github.com/devanshhhhh/dsa-problem-base/assets/84448303/44203b6f-615a-4310-869e-8d38815df896)
 
 ![Screenshot (72)](https://github.com/devanshhhhh/dsa-problem-base/assets/84448303/958c0056-88fa-4047-aefb-e06722d5e51e)
+
+![Screenshot (73)](https://github.com/devanshhhhh/dsa-problem-base/assets/84448303/f4c5c38f-1444-4a70-aaa2-b554effd1576)
